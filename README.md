@@ -147,12 +147,14 @@ Most of my client work is private. These are the public places to check how I bu
 - [PostgreSQL integration tests](https://github.com/Silokit/module-ecommerce/tree/main/tests/Integration) for ledger, escrow, payouts, chargebacks and duplicate requests, including concurrent workers.
 
 **Modern engineering**
+- [Enterprise integration patterns](https://github.com/ReggieTe/enterprise-integration-patterns): signed webhooks, idempotency, retry with dead-lettering, a transactional outbox, Commerce → ERP order sync and reconciliation in PHP / Symfony, with 18 tested failure scenarios.
 - Contract-first design with [conformance tests](https://github.com/Silokit/module-ecommerce/tree/main/tests/Conformance) shared across implementations.
 - AI-assisted delivery with guardrails: each SiloKit repo ships `AGENTS.md` and `SKILL.md` so agents follow the same rules as people.
 - [EasyApply release notes](https://github.com/ReggieTe/easyapply-release) for a platform I run in production.
 
 ## Open Source
 
+- **[Enterprise integration patterns](https://github.com/ReggieTe/enterprise-integration-patterns)** — reference PHP / Symfony implementations of signed webhooks, idempotency, retry and dead-letter, transactional outbox, Commerce → ERP sync, contract tests and reconciliation.
 - **[Magento Install / Restore / Remove Kit](https://github.com/ReggieTe/magento-install-restore-remove-kit)** — install, back up, restore and remove Magento 2, OpenMage or an existing repo on Ubuntu / Debian with Apache or Nginx, with a production mode and a CI-ready pre-production check.
 - **[Magento 2 image search](https://github.com/ReggieTe/magento-image-search)** — product search by image using Google Cloud Vision.
 - **[Magento 2 log cleaner](https://github.com/ReggieTe/magento-2-log-cleaner)** — cleans log files before they fill the disk.
