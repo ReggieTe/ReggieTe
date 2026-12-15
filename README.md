@@ -3,7 +3,7 @@
 **Adobe Commerce Cloud Technical Lead · eCommerce Consultant · DXP Integration · 7 Adobe Certified (3 Expert)**
 
 South Africa · Available for contract / consulting  
-[![Website](https://img.shields.io/badge/rtembachako.com-1f6feb?style=flat-square&logo=googlechrome&logoColor=white)](https://rtembachako.com)
+[![Website](https://img.shields.io/badge/reggiete.github.io-1f6feb?style=flat-square&logo=googlechrome&logoColor=white)](https://reggiete.github.io/)
 [![EasyApply](https://img.shields.io/badge/easyapply.co.za-0b7285?style=flat-square&logo=googlechrome&logoColor=white)](https://easyapply.co.za)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/registembachako)
 [![Email](https://img.shields.io/badge/tembachakoregis@gmail.com-24292f?style=flat-square&logo=gmail&logoColor=white)](mailto:tembachakoregis@gmail.com)
@@ -63,22 +63,22 @@ Consultant-led Adobe DXP handbooks covering migration, development, integrations
 - Diagnosed production issues across application, integration and infrastructure layers, with code review and QA before release.
 
 ### Senior PHP Developer
-**Aug 2023 – Jan 2024** · Platform45 (Client: Primedia) · Cape Town, ZA
+**Aug 2023 – Jan 2024** · Platform45 (Client: Primedia) · South Africa
 
 - Migrated a legacy PHP codebase to Symfony/Laravel, enforced SOLID and PSR standards in review, and hardened the platform against the OWASP Top 10, with zero post-deployment security incidents.
 
 ### Senior Adobe Commerce Developer
-**Jan 2022 – Sep 2022 · Part-time** · Vectra Business Technologies · Cape Town, ZA
+**Jan 2022 – Sep 2022 · Part-time** · Vectra Business Technologies · South Africa
 
 - Built bespoke Adobe Commerce/Magento 2 modules and third-party ERP/CRM integrations for B2C clients, and led technical design reviews and impact assessments that prevented costly architectural regressions.
 
 ### Senior Open-Source Developer
-**Jan 2022 – Jun 2023** · Skhomo Technologies (Client: Western Cape Government) · Cape Town, ZA
+**Jan 2022 – Jun 2023** · Skhomo Technologies (Client: Western Cape Government) · South Africa
 
 - Cut page load times by up to 35% through query optimisation, indexing and server-side caching on citizen-facing government applications.
 
 ### Adobe Commerce Developer
-**Mar 2018 – Mar 2021** · SQLI SA · Cape Town, ZA · Including a first year as PHP Support Engineer  
+**Mar 2018 – Mar 2021** · SQLI SA · South Africa · Including a first year as PHP Support Engineer  
 **Stack:** Adobe Commerce/Magento 2, PHP, MySQL, Redis, Varnish, AWS, WooCommerce, JavaScript, Knockout, LESS, Git
 
 - Developed and maintained enterprise Magento 2 storefronts with multi-store and multi-website configuration: custom modules, EAV attributes, admin grids and forms.
@@ -99,9 +99,40 @@ Consultant-led Adobe DXP handbooks covering migration, development, integrations
 - Merchant detail that makes commerce usable. Per-merchant payment methods and credentials with a fallback chain, VAT-inclusive pricing as a merchant setting, tax invoices at any order stage, and daily settlement statements.
 - Multi-tenant at application and infrastructure level. Many merchant tenants and 15 storefront hosts on a shared, isolated hosting tier, with queue workers and realtime updates behind them.
 
+### SiloKit — open engineering foundation for AI-built business apps
+**2026 – Present · In development**  
+"Vibe it. Silo keeps it safe." The AI builds the features; the SDK provides what it must never improvise · [Website](https://silokit.github.io/) · [GitHub org](https://github.com/Silokit)  
+**Stack:** PHP SDK, Symfony bundle, PostgreSQL 16, OpenAPI, JSON Schema, state machines, conformance tests
+
+- Identity, roles and isolated business environments (PERSON, PERSONA, SILO), deny-by-default Policy and a hash-chained audit trail with signed checkpoints.
+- A double-entry ledger, wallets and escrow with evidence and disputes, plus orders, reconciliation, fees and chargebacks, with idempotency and an outbox underneath.
+- Spec v12.1.1 ratified, contracts at 0.2.0 draft, and Gates 1 and 2 passing on PostgreSQL (a complete simulated sale, settlement and recovery). Real money stays blocked until independent, legal and recovery reviews are complete.
+
+### Rankini — verifiable marketplace for taxi and bus ranks
+**2026 – Present · In development · Private**  
+"Rankini doesn't make the rank formal. It makes the informal verifiable." SiloKit's second reference app, for South Africa and Zimbabwe  
+**Stack:** Symfony 7.4 LTS, Twig, SiloKit, PostgreSQL, Redis, Paystack (ZA), EcoCash (ZW)
+
+- Three services: RankEats (food at the rank), RankTravel (bus tickets with a free meal on the way) and RankPost (parcels across ranks and borders).
+- Marshals inspect vendors, runners and bus teams in person, and every handover is a handshake of photo, GPS and, where needed, a one-time code.
+- Licensed providers split every payment, so Rankini never holds customer funds.
+
 ### FAKA iAction — QR-to-action payments platform for creators
 **Oct 2026 – Present · Pre-pilot**  
-Contract-first Symfony platform with Paystack checkout, a ledger and automatic refunds · [GitHub](https://github.com/Faka-iAction)
+Scan → interact → pay → outcome · [GitHub org](https://github.com/Faka-iAction)  
+**Stack:** Symfony (reference), Spring Boot, ASP.NET Core, FastAPI, Flutter, OpenAPI v1, Paystack
+
+- Audiences Request, Vote, Bid, send a Shout-out or Tip by scanning a QR code, with no app or account needed. FAKA iRequest, for song requests, is the first product.
+- Contract first, with one database behind four backends that are all tested against the same conformance fixtures.
+- Non-custodial: a licensed provider holds the money, and undelivered paid actions are refunded automatically.
+
+## Open Source
+
+- **[Magento Install / Restore / Remove Kit](https://github.com/ReggieTe/magento-install-restore-remove-kit)** — install, back up, restore and remove Magento 2, OpenMage or an existing repo on Ubuntu / Debian with Apache or Nginx, with a production mode and a CI-ready pre-production check.
+- **[Magento 2 image search](https://github.com/ReggieTe/magento-image-search)** — product search by image using Google Cloud Vision.
+- **[Magento 2 log cleaner](https://github.com/ReggieTe/magento-2-log-cleaner)** — cleans log files before they fill the disk.
+- **[Magento 2 quiz app](https://github.com/ReggieTe/magento-2-quiz-app)** and **[certification Q&A](https://github.com/ReggieTe/magento-2-certification)** — Flutter practice quiz and study notes for the Magento 2 exams.
+- **[Ental](https://github.com/ReggieTe/ental)** (Symfony car rental) · **[cmenu](https://github.com/ReggieTe/cmenu)** (Flutter restaurant menus)
 
 ## Technical Skills
 
@@ -133,4 +164,4 @@ Chinhoyi University of Technology, Zimbabwe
 
 ## 📬 Get in touch
 
-📧 **tembachakoregis@gmail.com** · 🌐 [rtembachako.com](https://rtembachako.com) · 💼 [LinkedIn](https://linkedin.com/in/registembachako)
+📧 **tembachakoregis@gmail.com** · 🌐 [reggiete.github.io](https://reggiete.github.io/) · 💼 [LinkedIn](https://linkedin.com/in/registembachako)
