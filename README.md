@@ -128,6 +128,29 @@ Scan → interact → pay → outcome · [Demo](https://faka-iaction.github.io/)
 - Contract first, with one database behind four backends that are all tested against the same conformance fixtures.
 - Non-custodial: a licensed provider holds the money, and undelivered paid actions are refunded automatically.
 
+## Inspect the code
+
+Most of my client work is private. These are the public places to check how I build.
+
+**Adobe Commerce**
+- [Magento Install / Restore / Remove Kit](https://github.com/ReggieTe/magento-install-restore-remove-kit): repeatable installs, backups and restores on Ubuntu / Debian, with a CI-ready pre-production check.
+- [Magento 2 image search](https://github.com/ReggieTe/magento-image-search) and [log cleaner](https://github.com/ReggieTe/magento-2-log-cleaner) modules.
+- Seven Adobe Commerce certifications, three at Adobe Certified Expert level (listed below).
+
+**Platform architecture**
+- [SiloKit contracts](https://github.com/Silokit/contracts): OpenAPI, JSON Schemas, events and [state machines](https://github.com/Silokit/contracts/tree/main/state-machines) that every backend is tested against.
+- [module-core](https://github.com/Silokit/module-core/tree/main/src/Core): [idempotent execution](https://github.com/Silokit/module-core/blob/main/src/Core/Idempotency/IdempotentExecutor.php), a [transactional outbox](https://github.com/Silokit/module-core/blob/main/src/Core/Event/OutboxRelay.php) and a [signed, checkpointed audit log](https://github.com/Silokit/module-core/tree/main/src/Core/Audit).
+
+**Financial correctness**
+- [Ledger](https://github.com/Silokit/module-ecommerce/blob/main/src/Ecommerce/Ledger/Ledger.php): double-entry journals that refuse anything that doesn't balance.
+- [Escrow](https://github.com/Silokit/module-ecommerce/blob/main/src/Ecommerce/Escrow/Escrows.php), [payouts](https://github.com/Silokit/module-ecommerce/blob/main/src/Ecommerce/Payment/Payouts.php) and [reconciliation](https://github.com/Silokit/module-ecommerce/blob/main/src/Ecommerce/Reconciliation/Reconciler.php).
+- [PostgreSQL integration tests](https://github.com/Silokit/module-ecommerce/tree/main/tests/Integration) for ledger, escrow, payouts, chargebacks and duplicate requests, including concurrent workers.
+
+**Modern engineering**
+- Contract-first design with [conformance tests](https://github.com/Silokit/module-ecommerce/tree/main/tests/Conformance) shared across implementations.
+- AI-assisted delivery with guardrails: each SiloKit repo ships `AGENTS.md` and `SKILL.md` so agents follow the same rules as people.
+- [EasyApply release notes](https://github.com/ReggieTe/easyapply-release) for a platform I run in production.
+
 ## Open Source
 
 - **[Magento Install / Restore / Remove Kit](https://github.com/ReggieTe/magento-install-restore-remove-kit)** — install, back up, restore and remove Magento 2, OpenMage or an existing repo on Ubuntu / Debian with Apache or Nginx, with a production mode and a CI-ready pre-production check.
