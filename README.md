@@ -90,6 +90,8 @@ Consultant-led Adobe DXP handbooks covering migration, development, integrations
 
 ## Projects
 
+*Click through the design prototypes: [Rankini](https://rankiniapp.github.io/) · [FAKA iAction](https://faka-iaction.github.io/) · [all demos](https://reggiete.github.io/demos/). Demos run on sample data; they are not live services.*
+
 ### EasyApply — multi-tenant commerce and services platform
 **Apr 2024 – Present · Live**  
 15 storefronts, REST API, 14 Flutter apps · Sole architect · [GitHub](https://github.com/ReggieTe/easyapply-release)  
@@ -109,8 +111,8 @@ Consultant-led Adobe DXP handbooks covering migration, development, integrations
 - Spec v12.1.1 ratified, contracts at 0.2.0 draft, and Gates 1 and 2 passing on PostgreSQL (a complete simulated sale, settlement and recovery). Real money stays blocked until independent, legal and recovery reviews are complete.
 
 ### Rankini — verifiable marketplace for taxi and bus ranks
-**2026 – Present · In development · Private**  
-"Rankini doesn't make the rank formal. It makes the informal verifiable." SiloKit's second reference app, for South Africa and Zimbabwe  
+**2026 – Present · In development**  
+"Rankini doesn't make the rank formal. It makes the informal verifiable." SiloKit's second reference app, for South Africa and Zimbabwe · [Demo](https://rankiniapp.github.io/) · [GitHub org](https://github.com/Rankiniapp) (code private)  
 **Stack:** Symfony 7.4 LTS, Twig, SiloKit, PostgreSQL, Redis, Paystack (ZA), EcoCash (ZW)
 
 - Three services: RankEats (food at the rank), RankTravel (bus tickets with a free meal on the way) and RankPost (parcels across ranks and borders).
@@ -119,7 +121,7 @@ Consultant-led Adobe DXP handbooks covering migration, development, integrations
 
 ### FAKA iAction — QR-to-action payments platform for creators
 **Oct 2026 – Present · Pre-pilot**  
-Scan → interact → pay → outcome · [GitHub org](https://github.com/Faka-iAction)  
+Scan → interact → pay → outcome · [Demo](https://faka-iaction.github.io/) · [GitHub org](https://github.com/Faka-iAction)  
 **Stack:** Symfony (reference), Spring Boot, ASP.NET Core, FastAPI, Flutter, OpenAPI v1, Paystack
 
 - Audiences Request, Vote, Bid, send a Shout-out or Tip by scanning a QR code, with no app or account needed. FAKA iRequest, for song requests, is the first product.
