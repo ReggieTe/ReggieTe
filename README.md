@@ -12,7 +12,7 @@ South Africa · Available for contract / consulting
 
 ## Professional Summary
 
-Adobe Commerce Cloud Technical Lead with a DXP integration focus and 9+ years in production PHP and Adobe Commerce since 2018. I hold seven Adobe Commerce certifications, three at Adobe Certified Expert level (Developer, Front-End, Business Practitioner). Most recently I led the team supporting myCCBA for Coca-Cola Beverages Africa across SADC and East Africa, owning Commerce delivery, integrations and production stability across multiple countries.
+Adobe Commerce Cloud Technical Lead with a DXP integration focus and 9+ years in production PHP and Adobe Commerce since 2018. I hold six Adobe Commerce certifications, three at Adobe Certified Expert level (Developer, Front-End, Business Practitioner), and a SwiftOtter Professional Developer credential. Most recently I led the team supporting myCCBA for Coca-Cola Beverages Africa across SADC and East Africa, owning Commerce delivery, integrations and production stability across multiple countries.
 
 My strength is owning boundaries across the DXP: Commerce owns transactional truth (catalogue, price, stock, order), AEM owns content, CRM/IAM owns the customer, a CDP owns behaviour and SAP/ERP owns financial truth. I design the integrations between them (APIs, signed webhooks, events, retry and reconciliation) so there are never two truths. Platform depth: Adobe Commerce Cloud plus custom deployments on AWS. I also build and run my own multi-tenant commerce platform end to end, covering checkout, payments, wallet ledger, VAT, refunds and settlement, and I work AI-first with human review as the final gate.
 
@@ -32,7 +32,7 @@ Consultant-led Adobe DXP handbooks covering migration, development, integrations
 
 ## Certifications
 
-*Seven Adobe Commerce certifications, three at Adobe Certified Expert level.*
+*Seven Adobe Commerce credentials: six Adobe certifications (three at Adobe Certified Expert level) and one from SwiftOtter.*
 
 - **Adobe Certified Expert — Adobe Commerce Developer** — Adobe · Aug 2025 · [Verify](https://certification.adobe.com/credential/verify/8748de0f-846b-11f0-8ca0-42010a400fd3)  
 - **Adobe Certified Expert — Adobe Commerce Business Practitioner** — Adobe · Jul 2025 · [Verify](https://certification.adobe.com/credential/verify/c0473940-699a-11f0-9b2a-42010a400fc3)  
@@ -115,7 +115,7 @@ Consultant-led Adobe DXP handbooks covering migration, development, integrations
 "Rankini doesn't make the rank formal. It makes the informal verifiable." SiloKit's second reference app, for South Africa and Zimbabwe · [Demo](https://rankiniapp.github.io/) · [GitHub org](https://github.com/Rankiniapp) (code private)  
 **Stack:** Symfony 7.4 LTS, Twig, SiloKit, PostgreSQL, Redis, Paystack (ZA), EcoCash (ZW)
 
-- Three services: RankEats (food at the rank), RankTravel (bus tickets with a free meal on the way) and RankPost (parcels across ranks and borders).
+- Four services in the app: Food (RankEats, food at the rank), Travel (RankTravel, bus tickets with a free meal on the way), Parcels (RankPost, across ranks and borders) and Shopping, which is planned for after MVP1.
 - Marshals inspect vendors, runners and bus teams in person, and every handover is a handshake of photo, GPS and, where needed, a one-time code.
 - Licensed providers split every payment, so Rankini never holds customer funds.
 
@@ -135,7 +135,7 @@ Most of my client work is private. These are the public places to check how I bu
 **Adobe Commerce**
 - [Magento Install / Restore / Remove Kit](https://github.com/ReggieTe/magento-install-restore-remove-kit): repeatable installs, backups and restores on Ubuntu / Debian, with a CI-ready pre-production check.
 - [Magento 2 image search](https://github.com/ReggieTe/magento-image-search) and [log cleaner](https://github.com/ReggieTe/magento-2-log-cleaner) modules.
-- Seven Adobe Commerce certifications, three at Adobe Certified Expert level (listed below).
+- Six Adobe Commerce certifications, three at Adobe Certified Expert level, plus a SwiftOtter credential (listed below).
 
 **Platform architecture**
 - [SiloKit contracts](https://github.com/Silokit/contracts): OpenAPI, JSON Schemas, events and [state machines](https://github.com/Silokit/contracts/tree/main/state-machines) that every backend is tested against.
@@ -147,7 +147,7 @@ Most of my client work is private. These are the public places to check how I bu
 - [PostgreSQL integration tests](https://github.com/Silokit/module-ecommerce/tree/main/tests/Integration) for ledger, escrow, payouts, chargebacks and duplicate requests, including concurrent workers.
 
 **Modern engineering**
-- [Enterprise integration patterns](https://github.com/ReggieTe/enterprise-integration-patterns): signed webhooks, idempotency, retry with dead-lettering, a transactional outbox, Commerce → ERP order sync and reconciliation in PHP / Symfony, with 18 tested failure scenarios.
+- [Enterprise integration patterns](https://github.com/ReggieTe/enterprise-integration-patterns): signed webhooks, idempotency, retry with dead-lettering, a transactional outbox, Commerce → ERP order sync and reconciliation in PHP / Symfony, with 19 tested failure scenarios.
 - Contract-first design with [conformance tests](https://github.com/Silokit/module-ecommerce/tree/main/tests/Conformance) shared across implementations.
 - AI-assisted delivery with guardrails: each SiloKit repo ships `AGENTS.md` and `SKILL.md` so agents follow the same rules as people.
 - [EasyApply release notes](https://github.com/ReggieTe/easyapply-release) for a platform I run in production.
